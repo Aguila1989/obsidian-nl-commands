@@ -1,0 +1,11 @@
+{
+  "id": "nl-commands",
+  "name": "Natural-Language Commands",
+  "version": "0.1.0",
+  "minAppVersion": "1.7.2",
+  "description": "Turns plain-English requests into previewable multi-step vault operations.",
+  "author": "Aguila1989",
+  "isDesktopOnly": false,
+  "authorUrl": "https://github.com/Aguila1989",
+  "fundingUrl": "https://buymeacoffee.com/aguila1989"
+}
